@@ -51,7 +51,7 @@ jobs:
       - name: Setup Rust
         run: rustup show
 
-      - uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # 2.91.3
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # 2.91.7
         with:
           tool: cargo-tarpaulin
 
